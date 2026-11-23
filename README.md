@@ -27,13 +27,11 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Selamat datang !
-
-{% hint style="danger" %}
-**Vtucord 2.0** secara bertahap akan mengganti nama menjadi **VtucordID**
-{% endhint %}
 
 Bayangkan, kamu adalah seorang VTuber yang sedang berkembang dan ingin membangun komunitas di Discord—tapi bingung harus mulai dari mana.\
 Atau mungkin, kamu sudah punya server Discord, tapi terasa berantakan dan susah merapikannya?

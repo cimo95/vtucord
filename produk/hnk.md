@@ -210,6 +210,7 @@ Server milik personal VTuber Agensi kami tata ulang dengan masa manajemen 1 bula
 * Seluruh aset yang digunakan untuk memenuhi syarat dalam pembuatan maupun perombakan server, sepenuhnya merupakan milik dan tanggung jawab VTuber PARTNER yang bersangkutan.&#x20;
 * Pengiriman trakteer dan donasi yang dilakukan oleh klien indie akan dianggap sebagai donasi, dan tidak dapat direfund.
 * Harap kembali perhatikan Ketentuan Umum No. 1 sebelum melanjutkan.
+* Tim VtucordID berhak untuk tidak menyertakan fitur tambahan seperti [S.R.S.Y](fitur.md#sistem-ringkasan-saluran-youtube) saat server diluluskan dengan atau tanpa alasan tertentu. (untuk semua jenis Buat Server)
 {% endhint %}
 
 ### Sudah memutuskan?  <a href="#sudah-siap-memesan" id="sudah-siap-memesan"></a>
